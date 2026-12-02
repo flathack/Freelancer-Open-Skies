@@ -13,9 +13,9 @@ Open Skies rebuilds the engine behind Microsoft's and Digital Anvil's space clas
 
 ### Recent development
 
-- 2026-11-26 · NPC traffic, encounters and formations
-- 2026-11-26 · Asteroid mining and collisions
-- 2026-11-26 · Cargo pods, debris and salvage
+- 2026-12-02 · Docking, launch and faction clearance
+- 2026-12-02 · Flight controls and autopilot
+- 2026-12-02 · Trading, ship purchases and equipment
 
 Latest accepted packages · Original save-game import; Random jobs and mission completion; Mission scripting, objectives and persistence
 
@@ -41,7 +41,7 @@ Expand a milestone to see each package and its checked acceptance criteria. A pa
 
 | Package | Status | Criteria met |
 | --- | --- | ---: |
-| R06 · Autopilot and obstacle avoidance | Open | 0/4 |
+| R06 · Autopilot and obstacle avoidance | Open | 3/4 |
 | R07 · Station docking, base interiors and launch | Open | 0/4 |
 | R08 · Planetary docking rings | Open | 0/4 |
 | R09 · Trade lane travel | Open | 0/4 |
