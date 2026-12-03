@@ -7,17 +7,17 @@ Open Skies rebuilds the engine behind Microsoft's and Digital Anvil's space clas
 <!-- port-status:start -->
 ## Port progress
 
-`0% ███░░░░░░░░░░░░░░░░░░░░░░ 100%`
+`0% ██████░░░░░░░░░░░░░░░░░░░ 100%`
 
-**13%** · 4 of 31 roadmap packages accepted
+**26%** · 8 of 31 roadmap packages accepted
 
 ### Recent development
 
-- 2026-12-02 · Docking, launch and faction clearance
 - 2026-12-02 · Flight controls and autopilot
-- 2026-12-02 · Trading, ship purchases and equipment
+- 2026-12-02 · Cargo pods, debris and salvage
+- 2026-12-02 · NPC traffic, encounters and formations
 
-Latest accepted packages · Original save-game import; Random jobs and mission completion; Mission scripting, objectives and persistence
+Latest accepted packages · Jump holes; Flight formations; Star system loading and transitions
 
 ### Roadmap by milestone
 
@@ -37,28 +37,28 @@ Expand a milestone to see each package and its checked acceptance criteria. A pa
 </details>
 
 <details>
-<summary>M2 · Travel — 0/8 accepted</summary>
+<summary>M2 · Travel — 3/8 accepted</summary>
 
 | Package | Status | Criteria met |
 | --- | --- | ---: |
-| R06 · Autopilot and obstacle avoidance | Open | 3/4 |
-| R07 · Station docking, base interiors and launch | Open | 0/4 |
+| R06 · Autopilot and obstacle avoidance | Open | 4/4 |
+| R07 · Station docking, base interiors and launch | Open | 4/4 |
 | R08 · Planetary docking rings | Open | 0/4 |
 | R09 · Trade lane travel | Open | 0/4 |
-| R10 · Star system loading and transitions | Open | 0/4 |
-| R11 · Jump gates and clearance | Open | 0/4 |
-| R12 · Jump holes | Open | 0/4 |
+| R10 · Star system loading and transitions | Accepted | 4/4 |
+| R11 · Jump gates and clearance | Accepted | 4/4 |
+| R12 · Jump holes | Accepted | 4/4 |
 | R13 · System map, navigation and contacts | Open | 0/4 |
 
 </details>
 
 <details>
-<summary>M3 · Sandbox — 1/8 accepted</summary>
+<summary>M3 · Sandbox — 2/8 accepted</summary>
 
 | Package | Status | Criteria met |
 | --- | --- | ---: |
 | R14 · NPC traffic, encounters and flight AI | Open | 0/4 |
-| R15 · Flight formations | Open | 0/4 |
+| R15 · Flight formations | Accepted | 4/4 |
 | R16 · Combat, weapons and destruction | Open | 0/4 |
 | R17 · Factions, reputation, policing and salvage | Open | 0/4 |
 | R18 · Base rooms, characters and cutscenes | Open | 0/4 |
