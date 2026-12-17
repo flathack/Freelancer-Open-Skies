@@ -13,9 +13,9 @@ Open Skies rebuilds the engine behind Microsoft's and Digital Anvil's space clas
 
 ### Recent development
 
-- 2026-12-03 · Trading, ship purchases and equipment
-- 2026-12-03 · Campaign missions and story progression
-- 2026-12-03 · System travel and navigation
+- 2026-12-16 · Flight stutter measurement: frame-time traces on a real-time reference route, first NPC spawn optimizations
+- 2026-12-16 · Long-session stability soak: trade lanes, combat, docking, trading, death, jumps and save/load in one process
+- 2026-12-16 · Contact list with original icons, filters and HUD input
 
 Latest accepted packages · Jump holes; Flight formations; Star system loading and transitions
 
@@ -28,10 +28,10 @@ Expand a milestone to see each package and its checked acceptance criteria. A pa
 
 | Package | Status | Criteria met |
 | --- | --- | ---: |
-| R01 · Reproducible setup and CI | Open | 0/4 |
-| R02 · Startup, input and shutdown | Open | 0/4 |
+| R01 · Reproducible setup and CI | Open | 2/4 |
+| R02 · Startup, input and shutdown | Open | 2/4 |
 | R03 · Ship state and save/load | Open | 0/4 |
-| R04 · Collision data and flight collisions | Open | 0/4 |
+| R04 · Collision data and flight collisions | Open | 1/4 |
 | R05 · Flight controls and maneuver priorities | Open | 0/4 |
 
 </details>
@@ -105,8 +105,8 @@ Expand a milestone to see each package and its checked acceptance criteria. A pa
 
 | Package | Status | Criteria met |
 | --- | --- | ---: |
-| R29 · Multiplayer server and persistent characters | Open | 0/4 |
-| R30 · Multiplayer gameplay and network validation | Open | 0/4 |
+| R29 · Multiplayer server and persistent characters | Open | 4/4 |
+| R30 · Multiplayer gameplay and network validation | Open | 4/4 |
 
 </details>
 <!-- port-status:end -->
