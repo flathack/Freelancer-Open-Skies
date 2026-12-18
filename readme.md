@@ -13,9 +13,9 @@ Open Skies rebuilds the engine behind Microsoft's and Digital Anvil's space clas
 
 ### Recent development
 
-- 2026-12-16 · Flight stutter measurement: frame-time traces on a real-time reference route, first NPC spawn optimizations
-- 2026-12-16 · Long-session stability soak: trade lanes, combat, docking, trading, death, jumps and save/load in one process
-- 2026-12-16 · Contact list with original icons, filters and HUD input
+- 2026-12-18 · Mission scripting and free-flight jobs
+- 2026-12-18 · Flight controls and autopilot
+- 2026-12-18 · NPC traffic, encounters and formations
 
 Latest accepted packages · Jump holes; Flight formations; Star system loading and transitions
 
@@ -30,7 +30,7 @@ Expand a milestone to see each package and its checked acceptance criteria. A pa
 | --- | --- | ---: |
 | R01 · Reproducible setup and CI | Open | 2/4 |
 | R02 · Startup, input and shutdown | Open | 2/4 |
-| R03 · Ship state and save/load | Open | 0/4 |
+| R03 · Ship state and save/load | Awaiting roadmap confirmation | 4/4 |
 | R04 · Collision data and flight collisions | Open | 1/4 |
 | R05 · Flight controls and maneuver priorities | Open | 0/4 |
 
