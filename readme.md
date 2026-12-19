@@ -13,9 +13,9 @@ Open Skies rebuilds the engine behind Microsoft's and Digital Anvil's space clas
 
 ### Recent development
 
+- 2026-12-19 · Campaign missions and story progression
 - 2026-12-18 · Mission scripting and free-flight jobs
 - 2026-12-18 · Flight controls and autopilot
-- 2026-12-18 · NPC traffic, encounters and formations
 
 Latest accepted packages · Jump holes; Flight formations; Star system loading and transitions
 
